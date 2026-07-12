@@ -1,0 +1,44 @@
+
+---
+
+## `.gitignore`
+
+```gitignore
+# MATLAB temporary files
+*.asv
+*.m~
+*.mlx.autosave
+*.mat
+
+# Generated figures and result files
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.eps
+*.fig
+*_results.mat
+*_summary.csv
+
+# Large benchmark data
+data/*.csv
+data/*.zip
+data/*.mat
+
+# Keep the data folder but not the large files
+!data/README.md
+
+# MATLAB / MEX build artefacts
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.dylib
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
